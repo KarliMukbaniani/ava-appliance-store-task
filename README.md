@@ -1,3 +1,11 @@
+## About The Project
+This project is an **Appliance Shop System** designed to perform data processing and business logic operations using the **Java Stream API**.
+
+### Key Features & Skills Demonstrated:
+* Complex data filtering, mapping, and aggregation using **Java Streams**.
+* Functional programming concepts in Java.
+* Efficient collection processing and clean unit-tested code.
+
 # Appliances shop. Stream API
 
 The purpose of this exercise is to check your knowledge of the Java Stream API and your ability to use it on practical tasks. 
